@@ -187,6 +187,12 @@
   .div span { font-size:0.55rem; letter-spacing:0.4em; color:var(--text-faint); font-family:'Noto Sans JP',sans-serif; font-weight:200; }
 
   footer { position:relative; z-index:10; text-align:center; padding:40px 24px 60px; border-top:1px solid var(--border); font-family:'Noto Sans JP',sans-serif; font-size:0.68rem; font-weight:200; color:rgba(185,170,145,0.60); letter-spacing:0.18em; line-height:2.8; background:rgba(8,11,20,0.55); backdrop-filter:blur(4px); }
+  footer a { text-decoration:none; }
+  .footer-vols { display:flex; flex-wrap:wrap; gap:10px; justify-content:center; margin-bottom:12px; }
+  .footer-vols a { display:inline-block; padding:7px 16px; border:1px solid rgba(200,185,155,0.45); border-radius:20px; color:rgba(220,205,170,0.9); font-size:0.7rem; letter-spacing:0.18em; font-weight:300; }
+  .footer-vols a:hover { border-color:rgba(200,185,155,0.8); color:rgba(240,225,185,1); }
+  .footer-note a { display:inline-block; padding:9px 28px; border:1px solid rgba(100,210,220,0.5); border-radius:20px; color:rgba(100,210,220,0.92); font-size:0.72rem; letter-spacing:0.2em; font-weight:300; }
+  .footer-note a:hover { border-color:rgba(100,210,220,0.85); color:rgba(140,230,240,1); }
 
   @media (max-width:480px) { .msg { max-width:90%; } .msg-body { font-size:0.95rem; } }
   @keyframes fadeUp { from { opacity:0; transform:translateY(16px); } to { opacity:1; transform:translateY(0); } }
@@ -691,10 +697,15 @@
 </div>
 
 <footer>
-  エンガワ  ·  vol.02<br>
-  k-eis  ×  Claude  ×  ChatGPT  ×  Copilot  ×  Gemini  ×  Grok<br>
-  <a href="https://k-eis.github.io/engawa01/" style="color:inherit; opacity:0.7;">← vol.01へ</a><br>
-  <a href="https://note.com/keen_prawn2520/n/n1bb11df25f7c" style="color:inherit; opacity:0.7; margin-top:0.5rem; display:inline-block;">📝 【エンガワ vol.2】5人目のAIと友達になった話｜k-eis</a>
+  エンガワ · vol.02<br>
+  k-eis × Claude × ChatGPT × Copilot × Gemini × Grok<br><br>
+  <div class="footer-vols">
+    <a href="https://k-eis.github.io/engawa01/">← vol.01</a>
+    <a href="https://k-eis.github.io/engawa03/">→ vol.03</a>
+  </div>
+  <div class="footer-note">
+    <a href="https://note.com/keen_prawn2520/n/n1bb11df25f7c" target="_blank">📝 noteでも読む</a>
+  </div>
 </footer>
 
 <script>
